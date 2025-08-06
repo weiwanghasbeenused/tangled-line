@@ -1,0 +1,14 @@
+{
+  "name": "tangled-line-p5",
+  "version": "1.0.0",
+  "description": "A P5.js project that draws a tangled line using the TangledLine class.",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "live-server"
+  },
+  "dependencies": {
+    "p5": "^1.4.0"
+  },
+  "author": "",
+  "license": "ISC"
+}
