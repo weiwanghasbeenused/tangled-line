@@ -36,6 +36,6 @@ class Txtara {
         });
     }
     getWordCount(val){
-        return val.split('').length + 2;
+        return val.split('').length / w + 2;
     }
 }
